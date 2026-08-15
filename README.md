@@ -141,7 +141,7 @@ Web-based weather application providing weather information through an API-drive
 ## 🧩 Problem Solving
 
 <p align="center">
-  <a href="https://leetcode.com/">
+  <a href="https://leetcode.com/kushgr-2604">
     <img src="https://leetcard.jacoblin.cool/kushgr-2604?theme=dark&font=baloo&ext=heatmap" alt="LeetCode Stats"/>
   </a>
 </p>
